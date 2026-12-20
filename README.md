@@ -4,7 +4,7 @@ RAW files shared for darktable Play Raw challenges.
 Download them from the Releases section.
 
 ## Christmas 2026 – DSCF4575.RAF
-A Christmas pyramid at a market in [TOWN], shot at blue hour.
+A giant Christmas pyramid (Weihnachtspyramide) above a stall at the Basel Christmas market, shot at blue hour.
 Edit it however you like and send your result by replying to the newsletter.
 Deadline: 31 January 2027.
 
